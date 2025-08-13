@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aravind's profile</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="bg-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- SINGLE NAVIGATION HEADER -->
+    <header>
+        <div class="container">
+            <nav class="glass">
+                <div class="logo" onclick="showPage('home')">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 48 48" fill="white" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Grid of circles with varying sizes -->
+                            <circle cx="16" cy="16" r="5" opacity="0.9"/>
+                            <circle cx="32" cy="16" r="4" opacity="0.8"/>
+                            <circle cx="16" cy="32" r="4" opacity="0.7"/>
+                            <circle cx="32" cy="32" r="5" opacity="0.85"/>
+                            <!-- Small accent dots -->
+                            <circle cx="24" cy="8" r="2" opacity="1"/>
+                            <circle cx="8" cy="24" r="2" opacity="0.9"/>
+                            <circle cx="40" cy="24" r="2" opacity="0.9"/>
+                            <circle cx="24" cy="40" r="2" opacity="1"/>
+                            <!-- Tiny corner dots -->
+                            <circle cx="8" cy="8" r="1" opacity="0.6"/>
+                            <circle cx="40" cy="8" r="1" opacity="0.6"/>
+                            <circle cx="8" cy="40" r="1" opacity="0.6"/>
+                            <circle cx="40" cy="40" r="1" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <span>ARAVIND'S PROFILE</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" onclick="showPage('home')" class="active">Home</a>
+                    <a href="#" onclick="showPage('about')">About</a>
+                    <a href="#" onclick="showPage('services')">Services</a>
+                    <a href="#" onclick="showPage('contact')">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="hero glass">
+                    <div class="hero-image">
+                        <img src="images/ai.jpg" alt="Modern Technology Interaction" />
+                    </div>
+                    <div class="hero-content">
+                        <h1>Welcome to my profile</h1>
+                        <h1>Who am i ?</h1>
+                        <p>AI Developer | Web Developer | Python & Backend Developer | JavaScript
+Skilled in building AI-powered applications, dynamic websites, and scalable backend systems.
+Experienced in Python, JavaScript, and API integration for seamless functionality.
+Passionate about creating efficient, user-friendly, and innovative digital solutions.</p>
+                        <a href="#" class="cta-button" onclick="showPage('about')">Learn More</a>
+                    </div>
+                </section>
+
+                <section class="features">
+                    <div class="feature-card glass">
+                        <div class="feature-icon">✨</div>
+                        <h3>AI/ML</h3>
+                        <p>Specialized in developing AI and machine learning solutions, from data preprocessing to model deployment.</p>
+                    </div>
+                    
+                    <div class="feature-card glass">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Fast API</h3>
+                        <p>Experienced in designing, integrating, and deploying RESTful services with FastAPI and Python.</p>
+                    </div>
+                    
+                    <div class="feature-card glass">
+                        <div class="feature-icon">📱</div>
+                        <h3>python back-end</h3>
+                        <p>I build backend systems using Python.I work with databases, APIs, and server-side logic.</p>
+                    </div>
+
+                    <div class="feature-card glass">
+                        <div class="feature-icon">🎨</div>
+                        <h3>web designing</h3>
+                        <p>I design clean and user-friendly websites.I create responsive layouts that work on all devices.</p>
+                    </div>
+
+                    <div class="feature-card glass">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Production-Ready Code & Services</h3>
+                        <p>I write clean and reliable code ready for real-world use.I build services that run smoothly in production.</p>
+                    </div>
+
+                    <div class="feature-card glass">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Integration</h3>
+                        <p>Simple to implement and customize for any project with clean, well-documented code and flexible components.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="about-content">
+                    <div class="about-text glass">
+                        <h2>About Me </h2>
+                        <p>I’m Aravind, an AI and web developer passionate about creating smart, efficient, and user-friendly applications.</p>
+                        <p>I work with Python, JavaScript, FastAPI, and modern AI frameworks to build everything from chatbots to intelligent assistants.</p>
+                        <p>My goal is to turn ideas into real-world solutions that make technology more helpful and accessible.</p>
+                    </div>
+                    
+                </section>
+
+               
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES PAGE -->
+    <div id="services" class="page">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="hero glass">
+                    <h1>My Projects</h1>
+                    <p>Innovative AI and web solutions built to solve real-world problems with efficiency and creativity.</p>
+                </section>
+
+                <section class="services-grid">
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">🎨</div>
+                            <h3>LangChain Streamlit Chatbot with Gemini API</h3>
+                        </div>
+                        <p>Built an interactive chatbot using LangChain, Streamlit, and Gemini API for intelligent conversation.</p>
+                        <ul class="service-features">
+                            <li>Built using LangChain for AI workflow orchestration.</li>
+                            <li>Integrated Google Gemini API for powerful LLM responses.</li>
+                            <li>User-friendly Streamlit interface for real-time interaction.</li>
+                            <li>Supports context-aware conversations with memory.</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">💻</div>
+                            <h3>Web Development</h3>
+                        </div>
+                        <p>Build fast, secure, and scalable websites using the latest web technologies and best practices.</p>
+                        <ul class="service-features">
+                            <li>Frontend Development</li>
+                            <li>Backend Integration</li>
+                            <li>Performance Optimization</li>
+                            <li>SEO Implementation</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">📱</div>
+                            <h3>Multi-Document RAG Chatbot</h3>
+                        </div>
+                        <p>  Created a retrieval-augmented generation chatbot capable of understanding and answering questions from multiple documents.</p>
+                        <ul class="service-features">
+                            <li>Retrieval-Augmented Generation for accurate answers.</li>
+                            <li>Handles multiple PDFs and text documents.</li>
+                            <li>Search-powered knowledge base integration.</li>
+                            <li>Provides contextual, source-linked responses.</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">🚀</div>
+                            <h3>Image Analyzer </h3>
+                        </div>
+                        <p>Developed a tool to process and analyze images, extracting key insights and data.</p>
+                        <ul class="service-features">
+                            <li>Processes and analyzes images for object and feature detection</li>
+                            <li>Uses AI models for image classification.</li>
+                            <li>Supports multiple file formats (JPG, PNG, etc.).</li>
+                            <li>Generates detailed analysis reports.</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">☁️</div>
+                            <h3>Jarvis AI Assistant</h3>
+                        </div>
+                        <p> Designed a personal AI assistant for task automation, information retrieval, and voice interaction.</p>
+                        <ul class="service-features">
+                            <li>Voice command recognition for hands-free operation.</li>
+                            <li>Performs task automation like reminders & searches.</li>
+                            <li>Integrates with APIs for real-time data.</li>
+                            <li>Offers personalized responses based on preferences.</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card glass">
+                        <div class="service-header">
+                            <div class="service-icon">🔐</div>
+                            <h3>Emotion Analyzer</h3>
+                        </div>
+                        <p>Implemented an AI model to detect and analyze emotions from text and speech inputs.</p>
+                        <ul class="service-features">
+                            <li>Detects emotions from text or speech.</li>
+                            <li>Uses NLP and sentiment analysis models.</li>
+                            <li>Supports multi-language emotion detection.</li>
+                            <li>Visualizes results with emotion charts and graphs.</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="contact-grid">
+                    <div class="contact-form glass">
+                        <h2>Mail Me</h2>
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="What's this about?">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" placeholder="Tell us about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="cta-button">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info glass">
+                        <h2>Contact Information</h2>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📧</div>
+                            <div class="contact-item-text">
+                                <h4>Email</h4>
+                                <p>aravindsumathi97@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📞</div>
+                            <div class="contact-item-text">
+                                <h4>Phone</h4>
+                                <p>+91 6381122175</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div class="contact-item-text">
+                                <h4>Address</h4>
+                                <p>elampillai<br>salem,637502</p>
+                            </div>
+                        </div>
+
+                       
+                    </div>
+                </section>
+
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- SINGLE FOOTER -->
+    <div id="footer">
+        <div class="container">
+            <footer class="glass">
+                <div class="footer-content">
+                    <div class="footer-links">
+                        <a href="#" onclick="showPage('about')">About Us</a>
+                        <a href="#" onclick="showPage('contact')">Contact</a>
+                        
+                        
+                    </div>
+                    <div class="copyright">
+                        &copy; Website created by Aravind | Email: aravindsumathi97</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
